@@ -2,6 +2,18 @@
 
 **[English](#english) | [Česky](#česky)**
 
+**QA & test automation**
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira">
+  <img src="https://img.shields.io/badge/Zephyr-4C2A85?style=for-the-badge" alt="Zephyr">
+  <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white" alt="IntelliJ IDEA">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude">
+</p>
+
+**Data & side projects**
+
 <p align="left">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
@@ -18,10 +30,12 @@
 
 ## English
 
-I'm a data specialist with a background in banking, now pivoting into the world of **Data Analytics** and **Bitcoin**.
+I'm a **QA tester at KBC**, where I test a CRM application and automate existing manual tests with the help of AI. I come from a data background in banking, and outside work I'm into **Data Analytics** and **Bitcoin**.
 
-- 🔭 Currently working on: my own Bitcoin node and the [Bitcoin network & ETF Power BI report](https://github.com/marekjungwirth/engeto-projekt-5-powerbi)
-- 🌱 Currently learning: **Python (pandas)**, **SQL**, **Power BI** and **on-chain analysis**
+- 💼 At work: CRM testing, test cases and bugs in **Jira** and **Zephyr**, test automation in **JavaScript** in **IntelliJ IDEA**, with **Claude** as my AI coding agent
+- 🧑‍💻 My JavaScript is beginner level: I read and review the code, and most of the writing is done by Claude
+- 🔭 Side projects: my own Bitcoin node and the [Bitcoin network & ETF Power BI report](https://github.com/marekjungwirth/engeto-projekt-5-powerbi)
+- 🌱 Currently learning: **JavaScript** and **test automation**, plus **Python (pandas)**, **SQL**, **Power BI** and **on-chain analysis**
 - 🚀 My goal: to use data to find the signal in the noise of the crypto world
 - 🌅 Portfolio website: [marekjungwirth.github.io](https://marekjungwirth.github.io/)
 - 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/marekjungwirth/) & [e-mail](mailto:jungwirth.marek@gmail.com)
@@ -47,10 +61,12 @@ I'm a data specialist with a background in banking, now pivoting into the world 
 
 ## Česky
 
-Jsem datový specialista s praxí v bankovnictví a teď se posouvám do světa **datové analytiky** a **Bitcoinu**.
+Pracuji jako **tester v KBC**, kde testuji CRM aplikaci a s pomocí AI automatizuji stávající manuální testy. Mám za sebou datovou praxi v bankovnictví a ve volném čase se věnuji **datové analytice** a **Bitcoinu**.
 
-- 🔭 Aktuálně pracuji na: vlastním Bitcoin nodu a [Power BI reportu o síti Bitcoin a ETF](https://github.com/marekjungwirth/engeto-projekt-5-powerbi)
-- 🌱 Učím se: **Python (pandas)**, **SQL**, **Power BI** a **on-chain analýzu**
+- 💼 V práci: testování CRM, testovací scénáře a chyby v **Jiře** a **Zephyru**, automatizace testů v **JavaScriptu** v **IntelliJ IDEA**, s **Claudem** jako AI agentem pro psaní kódu
+- 🧑‍💻 JavaScript mám zatím na začátečnické úrovni: kód čtu a kontroluji, většinu psaní za mě dělá Claude
+- 🔭 Vedlejší projekty: vlastní Bitcoin node a [Power BI reportu o síti Bitcoin a ETF](https://github.com/marekjungwirth/engeto-projekt-5-powerbi)
+- 🌱 Učím se: **JavaScript** a **automatizaci testů**, k tomu **Python (pandas)**, **SQL**, **Power BI** a **on-chain analýzu**
 - 🚀 Můj cíl: pomocí dat najít signál v šumu kryptosvěta
 - 🌅 Portfolio: [marekjungwirth.github.io](https://marekjungwirth.github.io/)
 - 📫 Kontakt: [LinkedIn](https://www.linkedin.com/in/marekjungwirth/) a [e-mail](mailto:jungwirth.marek@gmail.com)
