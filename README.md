@@ -33,7 +33,7 @@
 I'm a **QA tester at KBC**, where I test a CRM application and automate existing manual tests with the help of AI. I come from a data background in banking, and outside work I'm into **Data Analytics** and **Bitcoin**.
 
 - 💼 At work: CRM testing, test cases and bugs in **Jira** and **Zephyr**, test automation in **JavaScript** in **IntelliJ IDEA**, with **Claude** as my AI coding agent
-- 🧑‍💻 My JavaScript is beginner level: I read and review the code, and most of the writing is done by Claude
+- 🧑‍💻 JavaScript: I read and review the test code, design the test logic and drive the implementation with Claude as my AI pair programmer, while sharpening my own coding skills along the way
 - 🔭 Side projects: my own Bitcoin node and the [Bitcoin network & ETF Power BI report](https://github.com/marekjungwirth/engeto-projekt-5-powerbi)
 - 🌱 Currently learning: **JavaScript** and **test automation**, plus **Python (pandas)**, **SQL**, **Power BI** and **on-chain analysis**
 - 🚀 My goal: to use data to find the signal in the noise of the crypto world
@@ -64,7 +64,7 @@ I'm a **QA tester at KBC**, where I test a CRM application and automate existing
 Pracuji jako **tester v KBC**, kde testuji CRM aplikaci a s pomocí AI automatizuji stávající manuální testy. Mám za sebou datovou praxi v bankovnictví a ve volném čase se věnuji **datové analytice** a **Bitcoinu**.
 
 - 💼 V práci: testování CRM, testovací scénáře a chyby v **Jiře** a **Zephyru**, automatizace testů v **JavaScriptu** v **IntelliJ IDEA**, s **Claudem** jako AI agentem pro psaní kódu
-- 🧑‍💻 JavaScript mám zatím na začátečnické úrovni: kód čtu a kontroluji, většinu psaní za mě dělá Claude
+- 🧑‍💻 JavaScript: testový kód čtu a reviewuju, navrhuji logiku testů a implementaci řídím s Claudem jako AI pair programmerem, přičemž se průběžně zlepšuji i v samotném psaní kódu
 - 🔭 Vedlejší projekty: vlastní Bitcoin node a [Power BI reportu o síti Bitcoin a ETF](https://github.com/marekjungwirth/engeto-projekt-5-powerbi)
 - 🌱 Učím se: **JavaScript** a **automatizaci testů**, k tomu **Python (pandas)**, **SQL**, **Power BI** a **on-chain analýzu**
 - 🚀 Můj cíl: pomocí dat najít signál v šumu kryptosvěta
